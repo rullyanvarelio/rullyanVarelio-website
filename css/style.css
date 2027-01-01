@@ -1,14 +1,12 @@
-/* :root {
-  --ink: #382f3d;
-  --link: #075985;
-  --visited: #56806f;
-  --border: #4a9dbb;
-  --text-main: #163b50;
-  --text-muted: #527487;
-  --paper: #f1faff;
-  --paper-blue: #e0f3fc;
+:root {
+  --primary: #0072ff;
+  --secondary: #eaf7ff;
+  --highlight: #00d4ff;
+  --vibrant: #26d07c;
+  --contrast: #0b2545;
+  --base: #ffffff;
   --note-yellow: #fff0b8;
-} */
+}
 
 * {
   box-sizing: border-box;
@@ -21,7 +19,6 @@ html {
 
 body {
   margin: 0;
-  color: var(--ink);
   font:
     13px Tahoma,
     Verdana,
@@ -35,31 +32,32 @@ body {
 }
 
 a {
-  color: var(--link);
+  color: var(--primary);
   text-decoration: underline;
 }
 
 a:visited {
-  color: var(--visited);
+  color: var(--contrast);
 }
 
 a:hover {
-  background: var(--note-yellow);
+  background: var(--vibrant);
+  color: var(--secondary)
 }
 
 .site-wrap {
   width: min(1050px, calc(100% - 24px));
   margin: 18px auto;
-  border: 3px ridge #fff;
-  box-shadow: 2px 3px 0 rgba(5, 53, 80, 0.5);
+  border: 3px ridge var(--base);
+  box-shadow: 3px 4px 0 rgba(11, 37, 69, 0.55);
 }
 
 .masthead {
   text-align: center;
-  color: #fff;
+  color: var(--base);
   padding: 14px 18px 10px;
-  background: linear-gradient(#1671a1, #075985);
-  border-bottom: 3px ridge #5f7986;
+  background: linear-gradient(var(--primary), var(--highlight));
+  border-bottom: 1px ridge var(--contrast);
 }
 
 .tiny-top {
@@ -67,7 +65,7 @@ a:hover {
     10px "Courier New",
     monospace;
   letter-spacing: 2px;
-  color: #dfe3f0;
+  color: var(--secondary);
 }
 
 .masthead h1 {
@@ -76,7 +74,7 @@ a:hover {
     bold 30px Georgia,
     serif;
   letter-spacing: 1px;
-  text-shadow: 2px 2px #242549;
+  text-shadow: 2px 2px var(--contrast);
 }
 
 .masthead p {
@@ -87,15 +85,15 @@ a:hover {
 }
 
 .sparkle {
-  color: #f6df9a;
+  color: var(--note-yellow);
 }
 
 .marquee {
   overflow: hidden;
   white-space: nowrap;
-  background: #e5e8f3;
-  color: #373a65;
-  border: 1px inset #fff;
+  background: var(--secondary);
+  color: var(--contrast);
+  border: 1px inset var(--base);
   padding: 3px;
   font: bold 11px Tahoma;
 }
@@ -121,23 +119,23 @@ a:hover {
   gap: 10px;
   padding: 10px;
   align-items: start;
-  background: #e8eaf0;
+  background: var(--base);
 }
 
 .box {
-  background: #fff;
-  border: 1px solid var(--border);
+  background: var(--base);
+  border: 1px solid var(--highlight);
   padding: 9px;
   margin-bottom: 10px;
-  box-shadow: 1px 1px 0 #cccbdc;
+  box-shadow: 1px 1px 0 var(--secondary);
 }
 
 .box h3 {
   margin: -2px -2px 8px;
   padding: 4px 6px;
-  background: #dddced;
-  border-bottom: 1px solid #a6a4c6;
-  color: #37366b;
+  background: var(--secondary);
+  border-bottom: 1px solid var(--primary);
+  color: var(--contrast);
   font-size: 11px;
   letter-spacing: 0.3px;
 }
@@ -148,11 +146,11 @@ a:hover {
 }
 
 .main-box h2 {
-  color: #36376b;
+  color: var(--contrast);
   font:
     bold 19px Georgia,
     serif;
-  border-bottom: 1px dotted #a4aac6;
+  border-bottom: 1px dotted var(--secondary);
   padding-bottom: 5px;
   margin: 0 0 12px;
 }
@@ -162,8 +160,8 @@ a:hover {
 }
 
 .page-heading {
-  background: #dcdeed;
-  border: 1px solid #a8aac8;
+  background: var(--secondary);
+  border: 1px solid var(--highlight);
   color: #363b6b;
   padding: 6px 9px;
   font-weight: bold;
@@ -356,7 +354,7 @@ time {
     #e4d9eb 8px,
     #e4d9eb 16px
   );
-  border: 1px inset #fff;
+  border: 1px inset var(--base);
   font:
     12px "Courier New",
     monospace;
@@ -437,7 +435,7 @@ footer {
   padding: 12px 8px;
   color: #5e5263;
   background: #dcdfed;
-  border-top: 2px ridge #fff;
+  border-top: 2px ridge var(--base);
   font-size: 11px;
 }
 
@@ -461,7 +459,7 @@ footer {
 
 .pixel-heart {
   color: #a43d67;
-  text-shadow: 1px 1px #fff;
+  text-shadow: 1px 1px var(--base);
 }
 
 @media (max-width: 760px) {
